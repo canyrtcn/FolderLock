@@ -1,12 +1,29 @@
-# FolderLock 🔒
+<p align="center">
+  <img src="assets/icon.ico" width="88" height="88" alt="FolderLock Logo" />
+</p>
 
-A lightweight Windows app for locking folders quickly or protecting their contents with AES-256-GCM encryption. Available in English and Turkish.
+<h1 align="center">FolderLock</h1>
 
-**[Download the latest release](https://github.com/canyrtcn/FolderLock/releases/latest)** · [Usage & troubleshooting](docs/usage.md) · [Development](docs/development.md) · [Release notes](docs/releases/)
+<p align="center">
+  <strong>Fast Folder Locking &amp; AES-256-GCM Encryption for Windows</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 / 11" />
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/Encryption-AES--256--GCM-2A2A30?style=flat-square" alt="AES-256-GCM" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-E5703E?style=flat-square" alt="MIT License" /></a>
+</p>
 
 <p align="center">
   <img src="assets/FolderLock_ui.png" alt="FolderLock application interface" width="520">
 </p>
+
+---
+
+A lightweight Windows app for locking folders quickly or protecting their contents with AES-256-GCM encryption. Available in English and Turkish.
+
+**[Download the latest release](https://github.com/canyrtcn/FolderLock/releases/latest)** · [Usage & troubleshooting](docs/usage.md) · [Development](docs/development.md) · [Release notes](docs/releases/)
 
 ## Download and run
 
